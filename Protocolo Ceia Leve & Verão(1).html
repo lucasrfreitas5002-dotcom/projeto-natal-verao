@@ -1,0 +1,827 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Protocolo Ceia Leve &amp; Verão</title>
+<meta name="description" content="Um guia curto para curtir a ceia e chegar ao verão mais leve, sem neura e sem restrições extremas.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+/* Direção: uma ceia de Natal que vira início de verão. Papel quente de fundo, pinheiro no palco,
+   vermelho de festa no momento de tipo, dourado de sol nos destaques e areia nos detalhes.
+   Tema único e claro, com todas as cores definidas explicitamente. */
+:root {
+  --paper: #FBF6EC;
+  --card: #FFFDF8;
+  --card-2: #FBF3E3;
+  --ink: #1B1A17;
+  --muted: #5B5448;
+  --line: #E7DCC7;
+  --pine: #123B2C;
+  --pine-2: #1F5A46;
+  --pine-ink: #0B2A1F;
+  --cream: #FBF6EC;
+  --cream-muted: #E6DCC6;
+  --red: #B3261E;
+  --red-hi: #C8372D;
+  --red-ink: #A11F18;
+  --red-deep: #8E1B15;
+  --gold: #E8B84A;
+  --gold-soft: #F6D58A;
+  --sun: #F28C28;
+  --sun-soft: #FCE8CC;
+  --sea: #1F7A7A;
+  --ok: #1D6B4A;
+  --warn-ink: #78350F;
+  --warn-soft: #FEF3C7;
+  --r-lg: 22px;
+  --r-md: 14px;
+  --r-sm: 10px;
+  --display: "Bricolage Grotesque", "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 1px 2px rgba(27, 26, 23, 0.06), 0 18px 32px -20px rgba(27, 26, 23, 0.38);
+  --shadow-lift: 0 2px 4px rgba(11, 42, 31, 0.2), 0 40px 70px -40px rgba(11, 42, 31, 0.85);
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(900px 480px at 100% -6%, rgba(232, 184, 74, 0.2), rgba(232, 184, 74, 0) 62%),
+    radial-gradient(760px 520px at -12% 46%, rgba(31, 122, 122, 0.08), rgba(31, 122, 122, 0) 64%);
+  color: var(--ink);
+  font: 400 1rem/1.6 var(--font);
+  -webkit-font-smoothing: antialiased;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-bottom: 112px;
+}
+.wrap { max-width: 1080px; margin-inline: auto; }
+h1, h2, h3 { margin: 0; color: var(--ink); letter-spacing: -0.02em; line-height: 1.12; text-wrap: balance; }
+h1, h2 { font-family: var(--display); font-weight: 800; }
+h3 { font-family: var(--font); font-size: 1.1rem; font-weight: 700; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2.3rem, 1.4rem + 3.6vw, 3.9rem); letter-spacing: -0.03em; }
+h2 { font-size: clamp(1.75rem, 1.2rem + 1.9vw, 2.5rem); letter-spacing: -0.025em; }
+p { margin: 0; }
+ul { margin: 0; padding: 0; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; border-radius: 8px; }
+.i { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Topo */
+.topbar { display: flex; align-items: center; gap: 12px; padding-block: 20px; }
+.brand { display: flex; align-items: center; gap: 12px; font-family: var(--display); font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em; }
+.brand-mark {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: linear-gradient(160deg, var(--gold-soft), var(--gold));
+  color: var(--pine); display: grid; place-items: center;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 10px 18px -10px rgba(154, 110, 20, 0.8);
+}
+.brand-mark strong { font-family: var(--display); font-weight: 800; font-size: 0.85rem; letter-spacing: -0.02em; }
+
+/* Palco: pinheiro com brilho de sol, texto e quiz lado a lado no desktop */
+.hero {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px;
+  padding: clamp(28px, 5vw, 60px) clamp(20px, 4vw, 52px);
+  border-radius: 32px; color: var(--cream);
+  background:
+    radial-gradient(90% 70% at 100% 0%, rgba(232, 184, 74, 0.26), rgba(232, 184, 74, 0) 60%),
+    linear-gradient(162deg, var(--pine-2) 0%, var(--pine) 56%, var(--pine-ink) 100%);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.14) inset, 0 2px 6px rgba(11, 42, 31, 0.25), 0 44px 80px -44px rgba(11, 42, 31, 0.9);
+}
+@media (min-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1fr) 440px; align-items: center; gap: 64px; }
+}
+.hero > :not(.hero-sun) { position: relative; z-index: 1; }
+.hero-sun {
+  position: absolute; z-index: 0; color: var(--gold);
+  width: min(340px, 80vw); height: auto; right: -110px; top: -120px;
+  opacity: 0.22; pointer-events: none;
+}
+.hero h1 { color: var(--cream); font-size: clamp(2.3rem, 1.5rem + 3.4vw, 4.1rem); line-height: 1.01; font-weight: 800; }
+.hero h1 em { font-style: normal; color: var(--gold-soft); }
+.lead { font-size: 1.12rem; color: var(--cream-muted); margin-top: 18px; max-width: 34em; }
+.facts { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+.facts li {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 13px; border-radius: 999px;
+  background: rgba(251, 246, 236, 0.1); border: 1px solid rgba(251, 246, 236, 0.26);
+  color: var(--cream); font-size: 0.875rem; font-weight: 600;
+}
+.facts .i { width: 16px; height: 16px; color: var(--gold); }
+
+/* Selo de moeda: decorativo, fora da leitura */
+.sticker {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 124px; height: 124px; margin-top: 30px; border-radius: 50%;
+  background: radial-gradient(circle at 34% 28%, #FBE7AE, var(--gold) 58%, #D39A2B);
+  color: var(--ink); text-align: center;
+  outline: 2px dashed rgba(27, 26, 23, 0.4); outline-offset: -10px;
+  transform: rotate(-8deg);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.7) inset, 0 16px 28px -14px rgba(0, 0, 0, 0.6);
+}
+.sticker span { font-size: 0.8rem; font-weight: 700; line-height: 1.25; }
+.sticker strong { font-family: var(--display); font-size: 2rem; font-weight: 800; line-height: 1; margin-top: 4px; letter-spacing: -0.02em; }
+
+/* Cartões: papel com sombra em camadas */
+.card {
+  background: linear-gradient(180deg, var(--card) 0%, var(--card-2) 100%);
+  border: 1px solid rgba(231, 220, 199, 0.8);
+  border-radius: var(--r-lg); padding: 24px;
+  box-shadow: var(--shadow-card);
+}
+#quiz {
+  color: var(--ink); padding: clamp(22px, 3vw, 30px);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 2px 4px rgba(11, 42, 31, 0.12), 0 18px 36px -22px rgba(0, 0, 0, 0.6);
+}
+.kicker { font-size: 0.9rem; font-weight: 600; color: var(--red-ink); }
+.text-btn {
+  background: none; border: 0; padding: 8px 0;
+  font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--muted);
+  text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+}
+.text-btn:hover { color: var(--ink); }
+.quiz-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.quiz-actions { display: flex; gap: 14px; }
+.progress { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; margin-top: 12px; box-shadow: inset 0 1px 2px rgba(27, 26, 23, 0.12); }
+.progress span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--gold), var(--sun) 55%, var(--red)); border-radius: 99px; transition: width 0.35s ease; }
+.q-title { font-size: 1.35rem; line-height: 1.25; margin-top: 20px; }
+.opts { display: grid; gap: 10px; margin-top: 16px; }
+.opt {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  width: 100%; min-height: 54px; padding: 14px 16px;
+  font: inherit; font-weight: 600; text-align: left; color: var(--ink);
+  background: var(--paper); border: 1.5px solid var(--line); border-radius: var(--r-md);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.8) inset, 0 2px 4px rgba(27, 26, 23, 0.04);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+.opt .i { color: var(--red-ink); transition: transform 0.2s ease; }
+.opt:hover { border-color: var(--sun); background: var(--sun-soft); transform: translateX(3px); box-shadow: 0 10px 18px -14px rgba(242, 140, 40, 0.9); }
+.opt:hover .i { transform: translateX(3px); }
+.opt:active { transform: scale(0.99); }
+.result-text { color: var(--muted); margin-top: 10px; }
+.note { font-size: 0.8rem; color: var(--muted); margin-top: 14px; }
+#quizResult .btn-primary { margin-top: 20px; }
+
+/* Botões: vermelho de festa com brilho no topo e sombra tingida */
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; min-height: 56px; padding: 14px 24px;
+  border: 0; border-radius: var(--r-md);
+  background: linear-gradient(180deg, var(--red-hi) 0%, var(--red) 52%, var(--red-deep) 100%);
+  color: #fff;
+  font: inherit; font-size: 1.05rem; font-weight: 700; text-align: center; text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.28) inset, 0 -2px 0 rgba(0, 0, 0, 0.12) inset, 0 14px 24px -14px rgba(142, 27, 21, 0.9);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px); filter: brightness(1.05);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.28) inset, 0 -2px 0 rgba(0, 0, 0, 0.12) inset, 0 22px 30px -14px rgba(142, 27, 21, 0.95);
+}
+.btn-primary:active { transform: translateY(0) scale(0.98); }
+.cta-row { margin-top: 24px; max-width: 360px; }
+
+/* Seções */
+.section { padding-block: 72px; }
+.section-head { max-width: 640px; margin-bottom: 26px; }
+.section-head p { color: var(--muted); margin-top: 10px; }
+#etapa-2 .section-head { margin-bottom: 0; }
+
+/* VSL: pôster de noite de festa com brilho dourado */
+.video {
+  position: relative; aspect-ratio: 9 / 16; max-width: min(100%, 340px); margin-top: 26px;
+  border-radius: var(--r-lg); overflow: hidden; background: var(--pine-ink);
+  box-shadow: var(--shadow-lift);
+}
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-poster {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  border: 0; color: var(--cream); font: inherit; cursor: pointer;
+  background:
+    radial-gradient(60% 70% at 50% 40%, rgba(232, 184, 74, 0.3), rgba(232, 184, 74, 0) 70%),
+    linear-gradient(160deg, var(--pine-2), var(--pine-ink));
+}
+.play {
+  width: 84px; height: 84px; border-radius: 50%;
+  background: linear-gradient(160deg, var(--gold-soft), var(--gold));
+  color: var(--pine); display: grid; place-items: center;
+  box-shadow: 0 0 0 12px rgba(232, 184, 74, 0.16), 0 18px 30px -12px rgba(0, 0, 0, 0.7);
+  transition: transform 0.2s ease;
+}
+.play svg { width: 30px; height: 30px; fill: currentColor; margin-left: 5px; }
+.video-poster:hover .play { transform: scale(1.06); }
+.poster-label { font-size: 0.9rem; font-weight: 600; color: var(--cream-muted); }
+
+/* Momento de tipo: o único bloco de cor cheia da página, em vermelho de festa */
+.moment {
+  position: relative; overflow: hidden; isolation: isolate;
+  margin-top: 16px;
+  padding: clamp(44px, 7vw, 100px) clamp(22px, 5vw, 64px);
+  border-radius: 32px; color: var(--cream);
+  background:
+    radial-gradient(70% 90% at 100% 0%, rgba(246, 213, 138, 0.42), rgba(246, 213, 138, 0) 62%),
+    linear-gradient(150deg, var(--red-hi) 0%, var(--red) 48%, var(--red-deep) 100%);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.22) inset, 0 40px 70px -40px rgba(142, 27, 21, 0.95);
+}
+.moment h2 {
+  position: relative; z-index: 1;
+  max-width: 17ch; color: var(--cream);
+  font-size: clamp(2.2rem, 1.2rem + 3.8vw, 4.2rem);
+  font-weight: 800; line-height: 1.02; letter-spacing: -0.035em;
+}
+.moment-sun {
+  position: absolute; z-index: 0; color: var(--cream);
+  right: -70px; bottom: -110px; width: min(300px, 70vw); height: auto;
+  opacity: 0.14; pointer-events: none;
+}
+
+/* Entregáveis: cada ícone usa uma cor do tema */
+.deliv-grid { list-style: none; display: grid; gap: 18px; }
+@media (min-width: 640px) { .deliv-grid { grid-template-columns: 1fr 1fr; } }
+.deliv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: start; }
+.deliv p { color: var(--muted); font-size: 0.95rem; margin-top: 6px; }
+.ico {
+  width: 48px; height: 48px; border-radius: 16px;
+  display: grid; place-items: center;
+  background: var(--pine); color: var(--gold);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 10px 18px -10px rgba(18, 59, 44, 0.9);
+}
+.ico .i { width: 22px; height: 22px; }
+.deliv:nth-child(2) .ico { background: var(--red); color: var(--cream); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 10px 18px -10px rgba(142, 27, 21, 0.9); }
+.deliv:nth-child(3) .ico { background: var(--sea); color: var(--cream); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 10px 18px -10px rgba(31, 122, 122, 0.9); }
+.deliv:nth-child(4) .ico { background: var(--sun); color: var(--ink); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.4) inset, 0 10px 18px -10px rgba(190, 96, 20, 0.9); }
+
+/* Oferta: cartão de pinheiro com ingresso de preço recortado */
+.card.offer {
+  max-width: 640px; position: relative; overflow: hidden;
+  padding: clamp(26px, 4vw, 44px);
+  color: var(--cream); border-color: transparent;
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(232, 184, 74, 0.2), rgba(232, 184, 74, 0) 55%),
+    var(--pine);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.14) inset, 0 2px 6px rgba(11, 42, 31, 0.25), 0 44px 80px -44px rgba(11, 42, 31, 0.9);
+}
+.offer h2 { color: var(--cream); }
+.offer-sub { color: var(--cream-muted); margin-top: 10px; }
+.pricing {
+  position: relative; margin-top: 24px; padding: 28px 24px; text-align: center;
+  background: linear-gradient(180deg, #FFFDF7 0%, #F6EBD4 100%);
+  border-radius: 20px; color: var(--ink);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 22px 34px -22px rgba(0, 0, 0, 0.7);
+}
+.pricing::before, .pricing::after {
+  content: ""; position: absolute; top: 50%;
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--pine); transform: translateY(-50%);
+}
+.pricing::before { left: -13px; }
+.pricing::after { right: -13px; }
+.price-from { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: var(--red); }
+.price-label { font-size: 0.9rem; font-weight: 600; color: var(--red-ink); margin-top: 10px; }
+.price-now {
+  font-family: var(--display); font-size: clamp(2.7rem, 2rem + 2.6vw, 3.8rem);
+  font-weight: 800; letter-spacing: -0.03em; line-height: 1.05;
+  color: var(--pine); font-variant-numeric: tabular-nums;
+}
+.price-note { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+.promo { font-weight: 600; color: var(--ok); margin-top: 8px; }
+.checkout-note { font-size: 0.85rem; color: var(--gold-soft); min-height: 1.2em; margin-top: 12px; }
+.guarantee {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: start;
+  margin-top: 22px; padding: 18px; border-radius: var(--r-md);
+  background: rgba(251, 246, 236, 0.07); border: 1px solid rgba(251, 246, 236, 0.2);
+}
+.guarantee .ico { background: var(--gold); color: var(--pine); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.5) inset; }
+.guarantee h3 { color: var(--cream); }
+.guarantee p { color: var(--cream-muted); font-size: 0.95rem; margin-top: 4px; }
+
+/* Para quem é */
+.fit-grid { display: grid; gap: 18px; }
+@media (min-width: 640px) { .fit-grid { grid-template-columns: 1fr 1fr; } }
+.fit-card h3 { display: flex; align-items: center; gap: 10px; }
+.mark { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; flex: 0 0 auto; }
+.mark .i { width: 16px; height: 16px; stroke-width: 2.4; }
+.mark.yes { background: var(--ok); color: #fff; }
+.mark.no { background: var(--red-ink); color: #fff; }
+.fit-card ul { list-style: none; margin-top: 14px; display: grid; gap: 10px; color: var(--muted); }
+
+/* FAQ */
+.faq { display: grid; gap: 12px; max-width: 760px; }
+.faq details {
+  background: linear-gradient(180deg, var(--card) 0%, var(--card-2) 100%);
+  border: 1px solid rgba(231, 220, 199, 0.8); border-radius: var(--r-sm);
+  padding: 0 20px; box-shadow: var(--shadow-card);
+}
+.faq summary {
+  cursor: pointer; list-style: none;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 16px 0; font-weight: 700;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--display); font-size: 1.6rem; font-weight: 800; line-height: 1; color: var(--red-ink); transition: transform 0.2s ease; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding: 0 0 16px; color: var(--muted); }
+
+/* Rodapé */
+.foot {
+  display: grid; gap: 12px; margin-top: 64px; padding-top: 28px;
+  border-top: 1px dashed rgba(27, 26, 23, 0.22);
+  font-size: 0.85rem; color: var(--muted);
+}
+.legal-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.legal-links a {
+  color: var(--ink); text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) no-repeat 0 100% / 0 1px;
+  transition: background-size 0.3s ease;
+}
+.legal-links a:hover { background-size: 100% 1px; }
+.todo { background: var(--warn-soft); color: var(--warn-ink); padding: 0 6px; border-radius: 6px; font-weight: 600; }
+
+/* Barra fixa de compra no celular: fita dourada no topo */
+.floating-cta {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px max(16px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  background: linear-gradient(180deg, #FFFDF7 0%, #F5E9CF 100%);
+  box-shadow: inset 0 3px 0 var(--gold), 0 -14px 28px -18px rgba(11, 42, 31, 0.6);
+  transform: translateY(110%); transition: transform 0.3s ease;
+}
+.floating-cta.visible { transform: none; }
+.floating-cta > div { min-width: 0; }
+.cta-title { font-size: 0.9rem; font-weight: 700; line-height: 1.3; }
+.cta-price { font-family: var(--display); font-size: 1.1rem; font-weight: 800; color: var(--red-ink); }
+.btn-small {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 46px; padding: 10px 18px; border-radius: var(--r-sm);
+  background: linear-gradient(180deg, var(--red-hi), var(--red));
+  color: #fff; box-shadow: 0 1px 0 rgba(255, 255, 255, 0.25) inset, 0 10px 18px -12px rgba(142, 27, 21, 0.9);
+  font-size: 0.95rem; font-weight: 700; text-decoration: none; white-space: nowrap;
+  flex: 0 0 auto;
+}
+.btn-small:hover { filter: brightness(1.06); }
+
+/* Entrada da página: uma vez ao carregar. Seções reveladas entram do mesmo jeito. */
+@keyframes enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+[data-enter] { animation: enter 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.facts[data-enter] { animation-delay: 0.12s; }
+#quiz[data-enter] { animation-delay: 0.18s; }
+.revealed { animation: enter 0.6s cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <strong>JL8</strong>
+      </span>
+      Ceia Leve &amp; Verão
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="hero-sun" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="46" fill="currentColor"/><path d="M100 6v26M100 168v26M6 100h26M168 100h26M33.4 33.4l18.4 18.4M148.2 148.2l18.4 18.4M166.6 33.4l-18.4 18.4M51.8 148.2l-18.4 18.4" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/></svg>
+
+      <div data-enter>
+        <h1 id="hero-title">Aproveite a ceia sem o peso do dia seguinte.</h1>
+        <p class="lead">Um guia de ceia leve e de início de verão para quem quer curtir o Natal sem neura e voltar à rotina sem radicalismo.</p>
+        <ul class="facts" data-enter>
+          <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Guia enviado por e-mail</li>
+          <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Pagamento único de R$ 27,00</li>
+          <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Garantia de 7 dias</li>
+        </ul>
+        <div class="sticker" aria-hidden="true"><span>Pagamento único</span><strong>R$ 27</strong></div>
+      </div>
+
+      <div class="card" id="quiz" data-enter>
+        <div id="quizSteps" aria-live="polite">
+          <div class="quiz-top">
+            <p class="kicker" id="qCount">Pergunta 1 de 3</p>
+            <div class="quiz-actions">
+              <button class="text-btn" id="qBack" type="button" hidden>Voltar</button>
+              <button class="text-btn" id="skipQuiz" type="button">Pular quiz</button>
+            </div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><span id="qBar"></span></div>
+          <h2 class="q-title" id="qText" tabindex="-1"></h2>
+          <div class="opts" id="qOpts"></div>
+          <p class="note">Depois do quiz, você vê a apresentação e a oferta.</p>
+        </div>
+
+        <div id="quizResult" hidden>
+          <p class="kicker">Seu perfil</p>
+          <h2 class="result-title" id="resTitle" tabindex="-1"></h2>
+          <p class="result-text" id="resText"></p>
+          <button class="btn-primary" id="toVsl" type="button">Ver o protocolo</button>
+          <p class="note">Resultado baseado nas suas respostas sobre hábitos. Não é avaliação de saúde.</p>
+          <div style="margin-top:12px"><button class="text-btn" id="qRestart" type="button">Refazer o quiz</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="etapa-2" aria-labelledby="video-title" hidden>
+      <div class="section-head">
+        <h2 id="video-title">Assista à apresentação rápida</h2>
+        <p>Entenda por que a restrição no Natal não funciona e como montar uma ceia leve, sem neura.</p>
+      </div>
+      <div class="video" id="video-container">
+        <button class="video-poster" id="videoPoster" type="button" aria-label="Carregar o vídeo da apresentação">
+          <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="poster-label">Vídeo de apresentação · 3 a 5 min</span>
+        </button>
+      </div>
+      <div class="cta-row">
+        <button class="btn-primary" id="toOffer" type="button">Ir para a oferta</button>
+      </div>
+    </section>
+
+    <div id="etapa-3" hidden>
+      <section class="moment" aria-labelledby="moment-title">
+        <svg class="moment-sun" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="46" fill="currentColor"/><path d="M100 6v26M100 168v26M6 100h26M168 100h26M33.4 33.4l18.4 18.4M148.2 148.2l18.4 18.4M166.6 33.4l-18.4 18.4M51.8 148.2l-18.4 18.4" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/></svg>
+        <h2 id="moment-title">Festa é para aproveitar. Depois, o protocolo ajuda você a voltar à rotina, sem regra rígida.</h2>
+      </section>
+
+      <section class="section" aria-labelledby="deliv-title">
+        <div class="section-head">
+          <h2 id="deliv-title">O que você recebe</h2>
+        </div>
+        <ul class="deliv-grid">
+          <li class="card deliv">
+            <span class="ico" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+            <div>
+              <h3>Estratégia Pré-Ceia do dia 24</h3>
+              <p>Um plano para os dias antes do Natal: escolhas leves, água ao longo do dia e como chegar à ceia sem fome exagerada.</p>
+            </div>
+          </li>
+          <li class="card deliv">
+            <span class="ico" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 7c1-2 3-2 4-1"/></svg></span>
+            <div>
+              <h3>16 Receitas Natalinas Refrescantes</h3>
+              <p>Pratos tradicionais em versões mais leves, saborosas e equilibradas.</p>
+            </div>
+          </li>
+          <li class="card deliv">
+            <span class="ico" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21 20c0-2.6-1.6-4.8-4-5.6"/></svg></span>
+            <div>
+              <h3>Guia da Ceia Alheia</h3>
+              <p>Como aproveitar a ceia na casa de parentes e lidar com a pressão para repetir, sem neura.</p>
+            </div>
+          </li>
+          <li class="card deliv">
+            <span class="ico" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 3s6 6.3 6 10.5A6 6 0 0 1 6 13.5C6 9.3 12 3 12 3z"/></svg></span>
+            <div>
+              <h3>Roteiro de 48h para voltar à rotina</h3>
+              <p>O passo a passo para retomar o ritmo nos dias 25 e 26. Não é dieta de restrição.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="oferta" aria-labelledby="offer-title">
+        <div class="card offer">
+          <h2 id="offer-title">Protocolo Ceia Leve &amp; Verão</h2>
+          <p class="offer-sub">Tudo o que você precisa para celebrar o Natal sem culpa e voltar à rotina com facilidade.</p>
+          <div class="pricing">
+            <p class="price-from" data-price-from>De R$ 67,00</p>
+            <p class="price-label">Por apenas</p>
+            <p class="price-now" data-price-now>R$ 27,00</p>
+            <p class="price-note">Guia enviado por e-mail após a confirmação do pagamento.</p>
+            <p class="promo" id="promoEnds" hidden></p>
+          </div>
+          <a class="btn-primary" href="#checkout" data-checkout style="margin-top:20px">Quero garantir meu acesso</a>
+          <p class="checkout-note" id="checkoutNote" role="status"></p>
+          <div class="guarantee">
+            <span class="ico" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <div>
+              <h3>Garantia de 7 dias</h3>
+              <p>Se você não ficar satisfeito, devolvemos 100% do valor pago em até 7 dias corridos após a compra, conforme o art. 49 do Código de Defesa do Consumidor.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="fit-title">
+        <div class="section-head">
+          <h2 id="fit-title">Para quem é, e para quem não é</h2>
+        </div>
+        <div class="fit-grid">
+          <div class="card fit-card">
+            <h3><span class="mark yes" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Para quem é</h3>
+            <ul>
+              <li>Quem quer curtir a ceia com a família sem culpa.</li>
+              <li>Quem busca receitas leves e saborosas.</li>
+              <li>Quem quer um roteiro simples para os dias seguintes.</li>
+            </ul>
+          </div>
+          <div class="card fit-card">
+            <h3><span class="mark no" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Para quem não é</h3>
+            <ul>
+              <li>Quem busca emagrecimento rápido ou soluções milagrosas.</li>
+              <li>Quem quer dietas restritivas extremas.</li>
+              <li>Quem tem alguma condição de saúde e não vai conversar com o médico antes de mudar a alimentação.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <div class="section-head">
+          <h2 id="faq-title">Dúvidas frequentes</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Como recebo o acesso ao material?</summary>
+            <p>Após a confirmação do pagamento, você recebe o acesso por e-mail, com o guia.</p>
+          </details>
+          <details>
+            <summary>Preciso de ingredientes difíceis?</summary>
+            <p>Não. As receitas usam ingredientes comuns, encontrados em qualquer mercado.</p>
+          </details>
+          <details>
+            <summary>Em quanto tempo vou ver resultado?</summary>
+            <p>Não prometemos resultados. Cada pessoa responde de um jeito. O material ajuda você a construir hábitos, não garante números na balança.</p>
+          </details>
+          <details>
+            <summary>O guia substitui acompanhamento médico ou nutricional?</summary>
+            <p>Não. O material tem caráter educativo e de bem-estar. Se você tem alguma condição de saúde, converse com seu médico ou nutricionista antes de mudar a alimentação.</p>
+          </details>
+          <details>
+            <summary>Posso pedir reembolso?</summary>
+            <p>Sim, em até 7 dias corridos após a compra, pela garantia descrita acima.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <p>Este conteúdo tem caráter educativo sobre hábitos alimentares e bem-estar. Não substitui consulta, diagnóstico ou tratamento com médico, nutricionista ou outro profissional de saúde. Resultados variam de pessoa para pessoa.</p>
+    <p class="legal-links"><a href="#termos">Termos de uso</a><a href="#privacidade">Política de privacidade</a></p>
+    <p>© 2026 Protocolo Ceia Leve &amp; Verão · Lucas Rodrigues da Silva Fleita (MEI) · CNPJ 70.439.395/0001-09 · R. São Luís, 900, JK, Araguaína/TO, CEP 77.816-010 · Contato lucas.r.freitas5002@gmail.com</p>
+  </footer>
+</div>
+
+<div class="floating-cta" id="floatingCta" inert>
+  <div>
+    <p class="cta-title">Protocolo Ceia Leve &amp; Verão</p>
+    <p class="cta-price" data-price-now>R$ 27,00</p>
+  </div>
+  <a class="btn-small" href="#checkout" data-checkout>Quero o protocolo</a>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  document.documentElement.lang = 'pt-BR';
+
+  /* ===== CONFIGURAÇÃO: edite só aqui ===== */
+  var CONFIG = {
+    productName: 'Protocolo Ceia Leve & Verão',
+    priceValue: 27,
+    currency: 'BRL',
+    regularPrice: 'R$ 67,00',   // preço riscado: só use se R$ 67 foi o preço praticado
+    promoPrice: 'R$ 27,00',
+    promoEndsText: 'Promoção válida até 20/12',          // ex.: 'Promoção válida até 24/12'. Vazio = não mostra
+    checkoutUrl: 'https://pay.cakto.com.br/fosg2hd_1410836',   // link real da plataforma de checkout
+    vslEmbedUrl: 'https://www.youtube-nocookie.com/embed/dNY0Lc00Dr4'             // embed da VSL (Panda Video, Vimeo...). Vazio = pôster sem vídeo
+  };
+
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function $(id) { return document.getElementById(id); }
+
+  /* ===== RASTREAMENTO =====
+     dataLayer (GTM/GA4), Meta Pixel e TikTok Pixel, quando instalados.
+     Os snippets oficiais entram no head do site final. Sem eles, nada quebra. */
+  var META_STANDARD = { ViewContent: 1, InitiateCheckout: 1, Purchase: 1 };
+  var TIKTOK_MAP = { ViewContent: 'ViewContent', InitiateCheckout: 'InitiateCheckout', Purchase: 'CompletePayment' };
+
+  function track(name, data) {
+    data = data || {};
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push(Object.assign({ event: name }, data));
+      if (typeof window.fbq === 'function') {
+        window.fbq(META_STANDARD[name] ? 'track' : 'trackCustom', name, data);
+      }
+      if (window.ttq && typeof window.ttq.track === 'function') {
+        window.ttq.track(TIKTOK_MAP[name] || name, data);
+      }
+    } catch (e) { /* rastreamento nunca trava a página */ }
+  }
+
+  /* ===== PREÇO, PROMOÇÃO E CHECKOUT ===== */
+  document.querySelectorAll('[data-price-from]').forEach(function (el) { el.textContent = 'De ' + CONFIG.regularPrice; });
+  document.querySelectorAll('[data-price-now]').forEach(function (el) { el.textContent = CONFIG.promoPrice; });
+  if (CONFIG.promoEndsText && $('promoEnds')) {
+    $('promoEnds').textContent = CONFIG.promoEndsText;
+    $('promoEnds').hidden = false;
+  }
+
+  document.querySelectorAll('[data-checkout]').forEach(function (a) {
+    a.setAttribute('href', CONFIG.checkoutUrl);
+    a.addEventListener('click', function (e) {
+      track('InitiateCheckout', { value: CONFIG.priceValue, currency: CONFIG.currency, content_name: CONFIG.productName });
+      if (CONFIG.checkoutUrl === '#checkout') {
+        e.preventDefault();
+        $('checkoutNote').textContent = 'Link de compra ainda não configurado.';
+      }
+    });
+  });
+
+  /* ===== QUIZ ===== */
+  var ARROW = '<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  var QUESTIONS = [
+    { q: 'Como você costuma se sentir após as festas de fim de ano?', opts: [
+      { t: 'Com a sensação de abdômen dilatado e retenção', p: 'inchaco' },
+      { t: 'Culpa por ter exagerado nos doces e carboidratos', p: 'controle' },
+      { t: 'Quero curtir a ceia com equilíbrio e sem neura', p: 'pe' }
+    ]},
+    { q: 'Qual é a sua maior dificuldade na ceia de Natal?', opts: [
+      { t: 'Resistir aos pratos tradicionais e às sobremesas', p: 'controle' },
+      { t: 'Pressão da família para comer além da conta', p: 'pe' },
+      { t: 'Falta de opções leves e refrescantes para o calor', p: 'inchaco' }
+    ]},
+    { q: 'Qual é o seu principal objetivo para o período festivo e o verão?', opts: [
+      { t: 'Um roteiro prático de 48h para voltar à rotina', p: 'inchaco' },
+      { t: 'Manter o corpo leve sem dietas restritivas', p: 'pe' },
+      { t: 'Aprender receitas festivas saborosas e mais leves', p: 'controle' }
+    ]}
+  ];
+  var PROFILES = {
+    inchaco: {
+      name: 'Foco no desconforto',
+      text: 'Você sente o corpo pesado depois das festas. O protocolo reúne escolhas mais leves na ceia, água ao longo do dia e um roteiro de 48h para voltar à rotina.'
+    },
+    controle: {
+      name: 'Ritmo sem neura',
+      text: 'Você quer aproveitar a ceia sem culpa e sem regras rígidas. O protocolo ensina a montar o prato com calma e a voltar à rotina sem radicalismo.'
+    },
+    pe: {
+      name: 'Equilíbrio no dia a dia',
+      text: 'Você já tem boas bases. O protocolo ajuda a manter esse equilíbrio na ceia e a levar a rotina para o verão.'
+    }
+  };
+  // Em caso de empate, vale a ordem desta lista.
+  var PRIORITY = ['inchaco', 'controle', 'pe'];
+
+  var answers = [];
+  var step = 0;
+  var started = false;
+
+  function renderStep() {
+    var q = QUESTIONS[step];
+    $('qCount').textContent = 'Pergunta ' + (step + 1) + ' de ' + QUESTIONS.length;
+    $('qBar').style.width = (step / QUESTIONS.length * 100) + '%';
+    document.querySelector('.progress').setAttribute('aria-valuenow', String(step));
+    $('qBack').hidden = step === 0;
+    $('qText').textContent = q.q;
+    var box = $('qOpts');
+    box.replaceChildren();
+    q.opts.forEach(function (o, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'opt';
+      var span = document.createElement('span');
+      span.textContent = o.t;
+      b.appendChild(span);
+      b.insertAdjacentHTML('beforeend', ARROW);
+      b.addEventListener('click', function () { choose(i); });
+      box.appendChild(b);
+    });
+  }
+
+  function choose(i) {
+    if (!started) { started = true; track('QuizStart'); }
+    answers[step] = QUESTIONS[step].opts[i].p;
+    step += 1;
+    if (step < QUESTIONS.length) {
+      renderStep();
+      $('qText').focus({ preventScroll: true });
+    } else {
+      finish();
+    }
+  }
+
+  function finish() {
+    var score = { inchaco: 0, controle: 0, pe: 0 };
+    answers.forEach(function (p) { score[p] += 1; });
+    var best = PRIORITY.slice().sort(function (a, b) {
+      return (score[b] - score[a]) || (PRIORITY.indexOf(a) - PRIORITY.indexOf(b));
+    })[0];
+
+    $('resTitle').textContent = PROFILES[best].name;
+    $('resText').textContent = PROFILES[best].text;
+    document.querySelector('.progress').setAttribute('aria-valuenow', String(QUESTIONS.length));
+    $('qBar').style.width = '100%';
+    $('quizSteps').hidden = true;
+    $('quizResult').hidden = false;
+    syncSticky();
+    track('QuizComplete', { profile: best });
+    $('resTitle').focus({ preventScroll: true });
+  }
+
+  $('qBack').addEventListener('click', function () {
+    if (step === 0) return;
+    step -= 1;
+    renderStep();
+    $('qText').focus({ preventScroll: true });
+  });
+
+  $('skipQuiz').addEventListener('click', function () {
+    track('QuizComplete', { skipped: true });
+    showVsl(true);
+  });
+
+  $('qRestart').addEventListener('click', function () {
+    answers = [];
+    step = 0;
+    $('quizResult').hidden = true;
+    $('quizSteps').hidden = false;
+    renderStep();
+    $('etapa-2').hidden = true;
+    $('etapa-2').classList.remove('revealed');
+    $('etapa-3').hidden = true;
+    $('etapa-3').classList.remove('revealed');
+    syncSticky();
+    $('quiz').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  renderStep();
+
+  /* ===== REVELAÇÃO: quiz -> VSL -> oferta ===== */
+  function showVsl(scroll) {
+    var s = $('etapa-2');
+    s.hidden = false;
+    s.classList.add('revealed');
+    if (scroll) s.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  function showOffer(scroll) {
+    var s = $('etapa-3');
+    s.hidden = false;
+    s.classList.add('revealed');
+    if (scroll) s.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    syncSticky();
+  }
+
+  $('toVsl').addEventListener('click', function () { showVsl(true); });
+  $('toOffer').addEventListener('click', function () { showOffer(true); });
+
+  $('videoPoster').addEventListener('click', function () {
+    var box = $('video-container');
+    if (CONFIG.vslEmbedUrl) {
+      var f = document.createElement('iframe');
+      f.src = CONFIG.vslEmbedUrl;
+      f.title = 'Vídeo de apresentação do protocolo';
+      f.allow = 'autoplay; fullscreen; picture-in-picture';
+      f.allowFullscreen = true;
+      box.replaceChildren(f);
+      showOffer(false);
+    } else {
+      showOffer(true);
+    }
+  });
+
+  /* ===== BARRA FIXA E VISUALIZAÇÃO DA OFERTA ===== */
+  var sticky = $('floatingCta');
+  var offerCard = $('oferta');
+  var inOffer = false;
+  var pastHero = false;
+  var viewed = false;
+
+  function syncSticky() {
+    var on = pastHero && !inOffer && !$('etapa-3').hidden;
+    sticky.classList.toggle('visible', on);
+    sticky.inert = !on;
+  }
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.target !== offerCard) return;
+        inOffer = entry.isIntersecting;
+        if (entry.isIntersecting && !viewed) {
+          viewed = true;
+          track('ViewContent', { content_name: CONFIG.productName, value: CONFIG.priceValue, currency: CONFIG.currency });
+        }
+      });
+      syncSticky();
+    }, { threshold: 0.3 }).observe(offerCard);
+  }
+
+  window.addEventListener('scroll', function () {
+    pastHero = window.scrollY > 600;
+    syncSticky();
+  }, { passive: true });
+
+  syncSticky();
+})();
+</script>
+
+</body></html>
